@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>燕归 | 闽南红砖文化数字展</title>
+    <meta
+      name="description"
+      content="燕归，闽南红砖文化数字展。以蔡氏古民居、燕尾脊与红砖雕刻为线索的沉浸式 UI 艺术设计页面。"
+    />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%2314110f'/%3E%3Cpath d='M32 8c-2 16-7 28-20 43 10-5 16-10 20-18 4 8 10 13 20 18C39 36 34 24 32 8Z' fill='%23b84a39'/%3E%3C/svg%3E"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="cursor-aura" aria-hidden="true"></div>
+    <div class="scroll-progress" aria-hidden="true"><span></span></div>
+
+    <div class="loader" aria-live="polite">
+      <div class="loader__panel loader__panel--left"></div>
+      <div class="loader__panel loader__panel--right"></div>
+      <div class="loader__content">
+        <p class="eyebrow">YAN GUI / RED BRICK ARCHIVE</p>
+        <div class="loader__title">燕归</div>
+        <div class="loader__bar" aria-hidden="true"><span></span></div>
+        <div class="loader__count">00</div>
+      </div>
+    </div>
+
+    <header class="site-nav">
+      <a class="brand" href="#top" aria-label="回到顶部">
+        <span>20</span>
+        <strong>燕归</strong>
+        <span>26</span>
+      </a>
+      <nav aria-label="展览导航">
+        <a href="#colors">色彩</a>
+        <a href="#patterns">拼花</a>
+        <a href="#ridge">燕尾脊</a>
+        <a href="#craft">砖雕</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero section-reveal">
+        <div class="hero__background">
+          <img src="assets/image10.jpg" alt="高翘简洁型燕尾脊照片" />
+        </div>
+        <div class="hero__grid">
+          <div class="hero__copy">
+            <p class="eyebrow">CAI CLAN RESIDENCE / MINNAN HERITAGE</p>
+            <h1 class="title-glyphs" aria-label="燕归">
+              <span aria-hidden="true">燕</span>
+              <span aria-hidden="true">归</span>
+            </h1>
+            <p class="hero__subtitle">闽南红砖文化数字展</p>
+          </div>
+          <div class="hero__artifact" data-tilt>
+            <img src="assets/image10.jpg" alt="高翘简洁的燕尾脊主视觉" />
+            <svg class="ridge-line" viewBox="0 0 420 520" aria-hidden="true">
+              <path d="M207 30 C200 115 180 210 110 315 C85 352 55 384 18 420" />
+              <path d="M213 30 C220 115 240 210 310 315 C335 352 365 384 402 420" />
+              <path d="M210 36 L210 454" />
+            </svg>
+          </div>
+          <div class="hero__caption">
+            <p>
+              从蔡氏古民居到红砖雕传习所，重新观看一片红砖里的归家、吉祥与匠心。
+            </p>
+            <a class="circle-link" href="#colors" aria-label="开始浏览展览">
+              <span>Scroll</span>
+              <i aria-hidden="true"></i>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="intro section-reveal">
+        <div class="intro__media">
+          <img src="assets/image8.jpg" alt="闽南古建筑屋脊侧面" />
+          <img src="assets/image9.jpg" alt="彩绘燕尾脊与脊兽" />
+        </div>
+        <div class="intro__text">
+          <p class="eyebrow">A JOURNEY THROUGH BRICK, RIDGE AND CRAFT</p>
+          <h2>不是把传统贴到屏幕上，而是让它在交互中重新呼吸。</h2>
+          <p>
+            页面以 Lumen Artspace 的沉浸式展陈节奏为参照，用真实采集照片建立视觉依据：
+            屋脊不再抽象化，拼花不再凭空生成，砖雕工序也不再重复同一张图。
+          </p>
+        </div>
+      </section>
+
+      <section id="colors" class="colors section-reveal">
+        <div class="section-heading">
+          <p class="eyebrow">D1-2 / COLOR ARCHIVE</p>
+          <h2>红砖之色</h2>
+        </div>
+        <div class="color-track" aria-label="红砖色彩档案">
+          <article class="color-card">
+            <img src="assets/image2.jpg" alt="浅砖红墙面纹理" />
+            <div class="swatch" style="--swatch: #c36a4e"></div>
+            <h3>浅砖红</h3>
+            <p>偏浅、带橙调，适合首屏与大面积暖光氛围。</p>
+          </article>
+          <article class="color-card">
+            <img src="assets/image3.jpg" alt="深赭红砖墙纹理" />
+            <div class="swatch" style="--swatch: #7f3429"></div>
+            <h3>深赭红</h3>
+            <p>带岁月痕迹的沉稳色，适合工艺与历史段落。</p>
+          </article>
+          <article class="color-card">
+            <img src="assets/image5.jpg" alt="艳橙红砖块拼装纹理" />
+            <div class="swatch" style="--swatch: #b84a39"></div>
+            <h3>艳橙红</h3>
+            <p>饱和、明亮，保留生活气息与现场温度。</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="patterns" class="patterns section-reveal">
+        <div class="section-heading">
+          <p class="eyebrow">D1-3 / PATTERN LIBRARY</p>
+          <h2>花样拼装</h2>
+          <p>纹样卡片全部回到照片依据，点击查看文化寓意和几何来源。</p>
+        </div>
+        <div class="pattern-grid">
+          <button
+            class="pattern-card"
+            data-title="福字拼花"
+            data-image="assets/image6.jpg"
+            data-copy="以中心菱形福字为视觉核心，周围砖面形成庄重的对称秩序，寓意福气满盈、家族兴旺。"
+            type="button"
+          >
+            <img src="assets/image6.jpg" alt="福字拼花红砖墙面" />
+            <span>福字拼花</span>
+          </button>
+          <button
+            class="pattern-card"
+            data-title="几何回纹"
+            data-image="assets/image7.jpg"
+            data-copy="红砖与浅色线条交错，形成墙角与柱面的节奏感，适合转译为导航、边框和滚动分割线。"
+            type="button"
+          >
+            <img src="assets/image7.jpg" alt="红砖几何回纹墙角" />
+            <span>几何回纹</span>
+          </button>
+          <button
+            class="pattern-card"
+            data-title="六边花样拼装"
+            data-image="assets/image4.jpg"
+            data-copy="六边形砖面具有强烈模块感，适合生成交互式图案矩阵，悬停时呈现砖缝与手工痕迹。"
+            type="button"
+          >
+            <img src="assets/image4.jpg" alt="六边形红砖拼装纹样" />
+            <span>六边花样拼装</span>
+          </button>
+        </div>
+      </section>
+
+      <section id="ridge" class="ridge section-reveal">
+        <div class="section-heading">
+          <p class="eyebrow">D2-2 / SWALLOWTAIL RIDGE</p>
+          <h2>燕尾脊形态校正</h2>
+        </div>
+        <div class="ridge__layout">
+          <figure class="ridge__stage">
+            <img id="ridgeImage" src="assets/image10.jpg" alt="当前燕尾脊类型" />
+            <figcaption id="ridgeCaption">
+              高翘简洁型：以 image10 为依据，强调高挑、分叉、挺拔与中心轴线。
+            </figcaption>
+          </figure>
+          <div class="ridge__types" role="list">
+            <button class="type-card" data-ridge="flat" type="button">
+              <span>01</span>
+              <strong>素面平缓型</strong>
+              <small>低弧线、古朴、沉静</small>
+            </button>
+            <button class="type-card" data-ridge="painted" type="button">
+              <span>02</span>
+              <strong>彩绘脊兽型</strong>
+              <small>装饰层次、脊兽、彩绘</small>
+            </button>
+            <button class="type-card is-active" data-ridge="high" type="button">
+              <span>03</span>
+              <strong>高翘简洁型</strong>
+              <small>高挑分叉、线条干净</small>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section id="craft" class="craft section-reveal">
+        <div class="section-heading">
+          <p class="eyebrow">D2-3 / CARVING PROCESS</p>
+          <h2>红砖雕工序</h2>
+          <p>三道工序使用不同视觉状态，避免重复同一张图片。</p>
+        </div>
+        <div class="craft__layout">
+          <div class="craft__steps" role="tablist" aria-label="红砖雕工序">
+            <button class="step is-active" data-step="rough" type="button">
+              <span>01</span>
+              打坯
+            </button>
+            <button class="step" data-step="polish" type="button">
+              <span>02</span>
+              修光
+            </button>
+            <button class="step" data-step="tools" type="button">
+              <span>03</span>
+              工具与刀法
+            </button>
+          </div>
+          <article class="craft__viewer" aria-live="polite">
+            <div class="craft__image" data-craft-stage>
+              <img id="craftImage" src="assets/craft-rough.png" alt="打坯工序：红砖雕刻初步成形" />
+              <div class="craft__glow" aria-hidden="true"></div>
+              <div class="craft__engraving" aria-hidden="true"></div>
+            </div>
+            <div>
+              <p class="eyebrow" id="craftLabel">PROCESS 01</p>
+              <h3 id="craftTitle">打坯</h3>
+              <p id="craftCopy">
+                第一道工序用木槌与凿刀打出大体轮廓，砖屑飞散，层次从粗粝的红土里慢慢浮现。
+              </p>
+              <div class="craft__meter" aria-hidden="true">
+                <span class="is-active"></span>
+                <span></span>
+                <span></span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="archive section-reveal">
+        <div class="archive__header">
+          <p class="eyebrow">FINAL ARCHIVE</p>
+          <h2>让古老的红砖文化在数字时代焕发新生。</h2>
+        </div>
+        <div class="marquee" aria-label="素材档案流">
+          <div class="marquee__track">
+            <img src="assets/image6.jpg" alt="福字拼花" />
+            <img src="assets/image7.jpg" alt="红砖墙面纹样" />
+            <img src="assets/image10.jpg" alt="燕尾脊" />
+            <img src="assets/image11.jpg" alt="砖雕展示" />
+            <img src="assets/image4.jpg" alt="六边形砖纹" />
+            <img src="assets/image8.jpg" alt="古建筑屋脊" />
+            <img src="assets/image6.jpg" alt="" aria-hidden="true" />
+            <img src="assets/image7.jpg" alt="" aria-hidden="true" />
+            <img src="assets/image10.jpg" alt="" aria-hidden="true" />
+            <img src="assets/image11.jpg" alt="" aria-hidden="true" />
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div class="modal" id="patternModal" aria-hidden="true">
+      <div class="modal__backdrop" data-close></div>
+      <article class="modal__panel" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+        <button class="modal__close" data-close type="button" aria-label="关闭">×</button>
+        <img id="modalImage" src="assets/image6.jpg" alt="" />
+        <div>
+          <p class="eyebrow">PATTERN DETAIL</p>
+          <h3 id="modalTitle">福字拼花</h3>
+          <p id="modalCopy"></p>
+        </div>
+      </article>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
